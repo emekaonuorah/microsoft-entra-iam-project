@@ -39,3 +39,4 @@ Passed
 ## What I Learned
 
 I learned how to create/onboard a new employee who just joined the organization.
+I have seen how Microsoft Entra ID manages cloud-based user identities.
