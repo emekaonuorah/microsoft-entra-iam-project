@@ -2,7 +2,7 @@
 
 ## Objective
 
-Create a new employee identity within
+To create a new employee identity within
 Microsoft Entra ID.
 
 ## Why is this important?
