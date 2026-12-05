@@ -21,7 +21,9 @@ for accessing corporate resources.
 
 ## Screenshot
 
-![User Created](../screenshots/01-user-created.png)
+![User Created](../screenshots/01-creating-user.png) 
+
+![User Created](../screenshots/02-user-created.png) 
 
 ## Testing
 
