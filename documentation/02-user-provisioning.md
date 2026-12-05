@@ -1,0 +1,39 @@
+# User Provisioning in Microsoft Entra ID
+
+## Objective
+
+Create a new employee identity within
+Microsoft Entra ID.
+
+## Why is this important?
+
+User provisioning allows an organisation
+to provide employees with digital identities
+for accessing corporate resources.
+
+## What I Did
+
+1. Logged into Microsoft Entra admin centre.
+2. Navigated to Users.
+3. Selected Create new user.
+4. Entered the employee details.
+5. Created the account.
+
+## Screenshot
+
+![User Created](../screenshots/01-user-created.png)
+
+## Testing
+
+Expected result:
+The new employee should appear in the user list.
+
+Actual result:
+The new user "jax Brown" was successfully created as seen in the screenshot
+
+Test status:
+Pass
+
+## What I Learned
+
+I learned how to create/onboard a new employee who just joined the organization.
