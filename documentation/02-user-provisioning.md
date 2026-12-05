@@ -31,10 +31,10 @@ Expected result:
 The new employee should appear in the user list.
 
 Actual result:
-The new user "jax Brown" was successfully created as seen in the screenshot
+The new user "Jax Brown" was successfully created and appears in the user list as seen in the screenshots above
 
 Test status:
-Pass
+Passed
 
 ## What I Learned
 
