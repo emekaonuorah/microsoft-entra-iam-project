@@ -77,7 +77,7 @@ The following membership assignments are planned:
 
 ### Screenshot: Finance Group Membership
 
-![Finance Members](../screenshots/03-finance-group-members.png)
+![Finance Members](../screenshots/04-finance-group-members.png)
 
 ## 8. Removing Group Members
 
@@ -90,7 +90,7 @@ The following membership assignments are planned:
 
 ### Screenshot: Member Removal
 
-![Member Removed](../screenshots/04-finance-member-removed.png)
+![Member Removed](../screenshots/05-finance-member-removed.png)
 
 ## 9. Security Testing
 
