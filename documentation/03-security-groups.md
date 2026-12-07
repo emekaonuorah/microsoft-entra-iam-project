@@ -96,10 +96,14 @@ The following membership assignments are planned and were successfully executed:
 
 | Test ID | Expected Result | Actual Result | Status |
 |---|---|---|---|
-| SG-001 | Four groups exist | successful | tested |
-| SG-002 | Jax is in SG-Finance | successful | tested |
-| SG-003 | Jax is not in SG-HR | successful | tested |
-| SG-004 | Jax is removed from SG-Finance | successful | tested |
+| SG-001 | Four groups exist | All four groups appeared in the Entra groups list | Pass|
+| SG-002 | Jax is in SG-Finance | Jax Brown appeared in SG-Finance members | Pass |
+| SG-003 | Jax is not in SG-HR | Jax Brown was not found in SG-HR members  | Pass |
+| SG-004 | Jax is removed from SG-Finance | Jax Brown was removed and no longer appeared in the membership list | Pass |
+
+## Test Environment
+
+Microsoft Entra ID admin centre.
 
 ## 10. Problems Encountered
 
