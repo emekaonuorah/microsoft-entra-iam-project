@@ -103,7 +103,7 @@ The following membership assignments are planned and were successfully executed:
 
 ## 10. Problems Encountered
 
-Document any problems and how they were resolved.
+N/A
 
 ## 11. Security Considerations
 
