@@ -57,7 +57,7 @@ department-based security groups.
 
 ## 7. Group Membership Management
 
-The following membership assignments are planned:
+The following membership assignments are planned and were successfully executed:
 
 | Employee | Department | Security Group |
 |---|---|---|
@@ -96,10 +96,10 @@ The following membership assignments are planned:
 
 | Test ID | Expected Result | Actual Result | Status |
 |---|---|---|---|
-| SG-001 | Four groups exist | Pending | Not tested |
-| SG-002 | Jax is in SG-Finance | Pending | Not tested |
-| SG-003 | Jax is not in SG-HR | Pending | Not tested |
-| SG-004 | Jax is removed from SG-Finance | Pending | Not tested |
+| SG-001 | Four groups exist | successful | tested |
+| SG-002 | Jax is in SG-Finance | successful | tested |
+| SG-003 | Jax is not in SG-HR | successful | tested |
+| SG-004 | Jax is removed from SG-Finance | successful | tested |
 
 ## 10. Problems Encountered
 
@@ -124,6 +124,11 @@ Resource and security policy assignments will
 be implemented in later phases of this project.
 
 ## 13. Lessons Learned
+
+I learned how to create groups, assign this groups owners and members as well as remove
+members from a group. 
+I also learned that we have different types of security groups (assigned, dynamic user, dynamic device) and 
+when they are used. 
 
 Describe what you learned from creating groups,
 assigning members and removing members.
