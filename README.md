@@ -31,8 +31,8 @@ secure its identity infrastructure.
 
 ## Project Progress
 
-- [ ] Tenant setup
-- [ ] Users and groups
+- [X] Tenant setup
+- [X] Users and groups
 - [ ] MFA
 - [ ] Conditional Access
 - [ ] Administrative roles
@@ -43,6 +43,11 @@ secure its identity infrastructure.
 ## Project Status
 
 In Progress
+
+## Technical Documentation
+
+- [User Provisioning](documentation/02-user-provisioning.md)
+- [Security Group Management](documentation/03-security-groups.md)
 
 ## Disclaimer
 
