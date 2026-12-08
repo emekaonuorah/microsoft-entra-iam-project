@@ -60,6 +60,7 @@ Authentication mode: Push
 ### MFA Policy
 
 ![MFA Policy](../screenshots/08-jax-authenticator-registered.png)
+![MFA Policy](../screenshots/09-signin-logs.png)
 
 ## 9. Security Testing
 
