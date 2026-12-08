@@ -63,7 +63,7 @@ Policy name: CA-MFA-SG-Finance-Pilot
 
 ### Authenticator Registration
 
-![Authenticator Registration](../screenshots/mfa-02-jax-authenticator-registered.png)
+![Authenticator Registration](../screenshots/07-mfa-setup-complete.png)
 
 ### MFA Policy
 
