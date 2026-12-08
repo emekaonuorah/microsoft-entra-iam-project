@@ -5,7 +5,7 @@
 
 To Implement multifactor authentication to improve
 the security of employee identities in the
-Northbridge Financial Services lab.
+Northgate Financial Services lab.
 
 ## 2. Business Scenario
 
@@ -24,7 +24,6 @@ unauthorised access caused by compromised passwords.
 
 - Microsoft Entra ID
 - Microsoft Authenticator
-- Conditional Access (if licensed and configured)
 - Microsoft 365
 
 ## 5. Authentication Method Configuration
@@ -33,18 +32,11 @@ Authentication method: Microsoft Authenticator
 
 Target group: SG-Finance
 
-Authentication mode: Push (where configured)
+Authentication mode: Push 
 
 ## 6. MFA Enforcement
 
-Record which method you actually used:
-
-- Conditional Access
-OR
 - Security Defaults
-
-Policy name: CA-MFA-SG-Finance-Pilot
-(if using Conditional Access)
 
 ## 7. Implementation Steps
 
@@ -67,7 +59,7 @@ Policy name: CA-MFA-SG-Finance-Pilot
 
 ### MFA Policy
 
-![MFA Policy](../screenshots/mfa-03-conditional-access-report-only.png)
+![MFA Policy](../screenshots/08-jax-authenticator-registered.png)
 
 ## 9. Security Testing
 
@@ -75,8 +67,8 @@ Record actual results in the testing folder.
 
 ## 10. Troubleshooting
 
-Document problems encountered and their
-confirmed resolutions.
+I could not set conditional access policy for MFA because my tenant lisencing
+I had to use the Security Defaults policy instead which still worked fine but has some limitations.
 
 ## 11. Security Considerations
 
