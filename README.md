@@ -33,7 +33,7 @@ secure its identity infrastructure.
 
 - [X] Tenant setup
 - [X] Users and groups
-- [ ] MFA
+- [X] MFA using Microsoft Authenticator and Security Defaults; Conditional Access blocked by licensing
 - [ ] Conditional Access
 - [ ] Administrative roles
 - [ ] Privileged Identity Management
@@ -48,6 +48,7 @@ In Progress
 
 - [User Provisioning](documentation/02-user-provisioning.md)
 - [Security Group Management](documentation/03-security-groups.md)
+- [MFA Implementation](documentation/04-mfa-implementation.md)
 
 ## Disclaimer
 
