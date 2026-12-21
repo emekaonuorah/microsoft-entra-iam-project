@@ -1,5 +1,13 @@
 
 # Microsoft Entra ID Multifactor Authentication
+Status: Completed with licensing limitation
+Date completed: [confirm date]
+Test user: Jax Brown
+Target group: SG-Finance
+Authentication method: Microsoft Authenticator
+Authentication mode: Push
+MFA enforcement: Security Defaults (tenant-wide)
+Conditional Access: Investigated, blocked by licensing; no policy created
 
 ## 1. Project Objective
 
@@ -29,23 +37,23 @@ unauthorised access caused by compromised passwords.
 ## 5. Authentication Method Configuration
 
 Authentication method: Microsoft Authenticator
-
 Target group: SG-Finance
-
-Authentication mode: Push 
+Authentication mode: Push
 
 ## 6. MFA Enforcement
 
 - Security Defaults
+- Scope: Tenant-wide
 
 ## 7. Implementation Steps
 
-1. Enabled Microsoft Authenticator.
-2. Configured the target group.
-3. Registered Jax Brown's account.
-4. Tested Authenticator verification.
-5. Configured the MFA enforcement policy.
-6. Reviewed sign-in logs.
+1. Enabled Microsoft Authenticator as an authentication method
+2. Configured the target group as SG-Finance and authentication mode as Push.
+3. Registered Microsoft authenticator  Jax Brown
+4. Tested Authenticator verification during sign in
+5. Confirmed that security Defaults remained enabled as  the available MFA enforcement option
+6. Reviewed the Microsoft Entra sign-in logs and authetication indetails to confirm MFA Completion.
+7. Configured 
 
 ## 8. Implementation Evidence
 
@@ -82,19 +90,17 @@ I had to use the Security Defaults policy instead which still worked fine but ha
 ## 12. Lessons Learned
 
 I learned that security Defaults provides tenant-wide MFA
-protection but does not support custom
-group-specific Conditional Access policies.
+protection but does not support custom group-specific Conditional Access policies.
 
 Also how to register an Authentication method (MFA) and check/inspect the administrative sign-in authentication logs
 to make sure that MFA is properly assigned and working.
 
-Explain what you learned from configuring,
-registering and testing MFA.
-
 ## 13. Conclusion
 
-Summarise the actual implementation and
-validation results.
+Microsoft Authenticator was successfully registered for Jax Brown, MFA sign-in succeeded, and Microsoft Entra sign-in logs confirmed MFA completion. All Four tests passed.
+
+Conditional Access remains blocked by lab tenant licensing, so Security Defaults remains the MFA enforcement mechanism. The lab is complete as an Authenticator and Security Defaults implementation with a documented licensing limitation.
+It is not a completed Conditional Access implementation.
 
 ## 14. Licensing Limitation
 
