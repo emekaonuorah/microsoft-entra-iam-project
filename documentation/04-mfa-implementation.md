@@ -1,23 +1,35 @@
 # Microsoft Entra ID Multifactor Authentication
 
-**Status:** Completed with licensing limitation  
-**Date documented:** 8 December 2026  
-**Test user:** Jax Brown  
-**Target group:** `SG-Finance`  
-**Authentication method:** Microsoft Authenticator  
-**Authentication mode:** Push  
-**MFA enforcement:** Security Defaults (tenant-wide)  
-**Conditional Access:** Investigated, blocked by licensing; no policy created
+**Project:** Microsoft Entra ID Multifactor Authentication
 
-## 1. Objective
+**Organisation:** Northgate Financial Services (Fictional)
 
-To implement multifactor authentication (MFA) for a test user in the Northgate Financial Services lab, register Microsoft Authenticator, and validate the result through Microsoft Entra sign-in logs.
+**Technology:** Microsoft Entra ID and Microsoft Authenticator
+
+**Project type:** Hands-on identity and access management lab
+
+**Status:** Implemented and tested using Security Defaults
+
+
+## 1.Project Objective
+
+- To implement multifactor authentication (MFA) for a test user in the Northgate Financial     Services lab as an authentication method.
+- Complete an MFA authentication challenge.
+- Investigate authentication events.
+- Validate the result through Microsoft Entra sign-in logs.
+- Understand Security Defaults and Conditional Access.
+- Document licensing and implementation limitations.
 
 ## 2. Business Scenario
 
-Northgate Financial Services is a fictional company used for this lab. The organisation wants to reduce the risk of unauthorised access caused by compromised passwords. MFA adds a second verification step so that a stolen password alone is not enough to sign in.
+Northgate Financial Services is a fictional company used for this lab. The organisation wants to reduce the risk of unauthorised access caused by compromised passwords. 
 
-This lab tested one Finance user. It does not claim that every employee account was registered or tested.
+The organisation requires employees to use additional authentication when Microsoft Entra
+requires multifactor authentication.
+
+MFA adds a second verification step so that a stolen password alone is not enough to sign in.
+
+This lab tested one Finance user (Jax Brown). It does not claim that every employee account was registered or tested.
 
 ## 3. Starting State
 
@@ -31,36 +43,65 @@ This lab tested one Finance user. It does not claim that every employee account 
 - Microsoft Entra ID
 - Microsoft Authenticator
 - Microsoft 365
+- Entra sign-in logs
 
 ## 5. Configuration
 
 ### Authentication method policy
 
+- **Test account:** Jax Brown
 - **Authentication method:** Microsoft Authenticator
 - **Target group:** `SG-Finance`
-- **Authentication mode:** Push
+- **Authentication mode:** Push notification
+- **Registered device:** iPhone 13 Pro Max
+- **Tenant security configuration:** Security Defaults enabled
 
-This controls which users can use Microsoft Authenticator as an authentication method. It is not, by itself, the MFA enforcement policy.
+Microsoft Authenticator was successfully registered
+through the employee's Security Info page.
 
-### MFA enforcement
-
-- **Enforcement mechanism:** Security Defaults
-- **Scope:** Tenant-wide
-
-Security Defaults remained enabled throughout the implementation. It provides baseline tenant-wide MFA protection, but it does not provide the custom, group-specific targeting available through Conditional Access. In particular, Security Defaults was not targeted only at `SG-Finance`; that group was the target for the Authenticator authentication method configuration, while enforcement came from Security Defaults.
 
 ## 6. Implementation Steps
 
-1. Enabled Microsoft Authenticator as an authentication method.
-2. Configured the target group as `SG-Finance` and the authentication mode as Push.
-3. Registered Microsoft Authenticator for Jax Brown.
-4. Tested Authenticator verification during sign-in.
-5. Confirmed Security Defaults remained enabled as the available MFA enforcement mechanism.
-6. Reviewed the Microsoft Entra sign-in logs and authentication details to confirm MFA completion.
+### Step 1: Enable Authentication Method
+
+Navigated to:
+
+Entra ID > Authentication methods > Policies
+
+Reviewed the Microsoft Authenticator policy
+and its availability for the test account.
+
+### Step 2: Register Microsoft Authenticator
+
+Navigated to:
+
+https://mysignins.microsoft.com/security-info
+
+Added Microsoft Authenticator as a sign-in method.
+
+Completed the registration process and verified
+the test notification.
+
+### Step 3: Perform MFA Authentication
+
+Initiated a Microsoft 365 sign-in using the
+test employee account.
+
+Completed the additional authentication
+using Microsoft Authenticator.
+
+### Step 4: Investigate Authentication Logs
+
+Navigated to:
+
+Entra ID > Monitoring & health > Sign-in logs
+
+Selected the relevant sign-in event and
+reviewed Authentication Details.
 
 Conditional Access was investigated as the enforcement option, but it could not be configured because of the lab tenant licensing. No Conditional Access policy was created, and Security Defaults was not disabled.
 
-## 7. Evidence
+## 7. Implementation Evidence
 
 ### Microsoft Authenticator authentication method policy
 
@@ -85,6 +126,15 @@ This screenshot records Microsoft Authenticator registered against Jax Brown's a
 ![Microsoft Entra sign-in logs showing MFA completion](../screenshots/09-signin-logs.png)
 
 This screenshot records the sign-in log evidence reviewed after the MFA sign-in test.
+The sign-in record showed:
+
+- Authentication policy: App requires MFA.
+- Authentication method: Mobile app notification.
+- Authentication succeeded: Yes.
+- Result detail: MFA completed.
+
+### Security Defaults
+![Security Defaults](../screenshots/mfa-04-security-defaults.png)
 
 ## 8. Security Testing
 
